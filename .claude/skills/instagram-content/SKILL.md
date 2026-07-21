@@ -35,16 +35,49 @@ que o perfil salvo evita, então sempre ancore o conteúdo gerado nos detalhes
 reais dele (área de atuação, público, cuidados específicos), não em dicas
 genéricas do nicho amplo ("direito", "advocacia").
 
+## Etapa de ideação: pesquisar notícias do nicho antes de sugerir conteúdo
+
+Sempre que o usuário pedir **sugestões/ideias de conteúdo** partindo do zero
+(sem já ter dado um tema pronto), a primeira coisa a fazer — antes de
+escrever qualquer ideia — é pesquisar o que está acontecendo agora no nicho
+dele, em vez de sugerir de memória. Para um advogado que constrói autoridade,
+comentar um caso, decisão ou movimento real e recente do setor tem muito mais
+força do que uma dica atemporal genérica, porque mostra que ele acompanha o
+que está acontecendo. Avise brevemente o usuário que você está pesquisando
+(ex: "Buscando notícias recentes de LGPD/compliance para embasar a
+sugestão...") antes de rodar as buscas, para que ele saiba que a sugestão vem
+de algo real, não inventado.
+
+Siga esse processo (detalhado em `references/news-ideation.md`):
+
+1. **Buscar** ~5 notícias recentes e relevantes para a área de atuação do
+   perfil (`profile.md`), usando `WebSearch`.
+2. **Ler** o conteúdo de cada uma com `WebFetch` — não decidir só pelo
+   título/resumo da busca.
+3. **Escolher** a única melhor entre as 5, com base em relevância para
+   empresas, potencial de virar conteúdo educativo/de autoridade, atualidade,
+   e segurança ética (ver critérios em `references/news-ideation.md`).
+4. **Apresentar** a sugestão começando exatamente com `Vamos falar sobre:`
+   seguido do tema escolhido, com contexto curto, a fonte e por que essa
+   notícia venceu as outras — antes de seguir para o ângulo/formato do post.
+
+Essa etapa não é necessária quando o usuário já chegou com o tema definido
+(ex: "escreve uma legenda sobre a nova resolução do TST que saiu ontem") — aí
+já se sabe o assunto, não há o que decidir.
+
 ## O que este assistente pode produzir
 
 Gere apenas o que o usuário pediu; não empacote automaticamente pacotes
 legenda+hashtags+calendário se só pediram uma coisa.
 
 ### 1. Ideias de post
-Traga 5-10 ideias variadas (não 10 variações da mesma ideia), cobrindo
-misturas de formatos: bastidores, prova social, educacional, conversa com a
-audiência, promocional. Para cada ideia, uma linha dizendo o ângulo e o
-formato sugerido (Reels, carrossel, foto única).
+Se o pedido é de sugestão/ideia partindo do zero, rode primeiro a etapa de
+ideação acima e ancore a ideia principal na notícia escolhida. Depois dela
+(ou junto, se fizer sentido), complete com mais ideias variadas cobrindo
+outros ângulos (bastidores, prova social, conversa com a audiência,
+promocional) para o usuário ter opções além da notícia — não é preciso que
+toda ideia da lista seja sobre a mesma notícia. Para cada ideia, uma linha
+dizendo o ângulo e o formato sugerido (Reels, carrossel, foto única).
 
 ### 2. Legendas
 Use `references/caption-formulas.md` para estruturas de gancho + corpo + CTA.
